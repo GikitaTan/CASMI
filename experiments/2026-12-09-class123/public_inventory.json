@@ -1,0 +1,10 @@
+{
+  "training": null,
+  "old_class2_pool": {
+    "class2_old_confirmed": 992,
+    "class2_identity_overlap_removed": 298,
+    "class2_retained_available": 694
+  },
+  "completed_panels": {},
+  "validation_complete": false
+}

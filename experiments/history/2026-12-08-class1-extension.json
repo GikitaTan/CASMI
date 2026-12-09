@@ -1,0 +1,15 @@
+{
+  "metrics": {
+    "1": {
+      "scenarios": 300,
+      "reused": 0,
+      "recall_at25": 0.47,
+      "positives": 141,
+      "all_zero": 159,
+      "empty": 0,
+      "pairwise": 141
+    }
+  },
+  "partial_class3": "Screening and reference verification only; GPU generation canceled.",
+  "classification": "300 new scenarios. Each has a distinct measured reference under the independent-spectrum criterion."
+}
