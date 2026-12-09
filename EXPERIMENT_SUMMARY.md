@@ -43,3 +43,7 @@ Class 1 的新场景固定使用一条 Query 谱。Class 2 和 Class 3 使用分
 | 3 | 500 | 39 | 7.8% | 39 |
 
 训练分组 OOF Router macro F1 为 0.759。
+
+Kaggle V2 Notebook 版本 `1` 已经排队。
+
+Kaggle V3 Notebook 版本 `1` 已经排队。
