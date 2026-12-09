@@ -1,0 +1,18 @@
+{
+  "scope": "Archived local holdout only. Same fitted V3 Router in every replay.",
+  "class1_controlled_replay": {
+    "queries": 100,
+    "deployment_adapter_correct": 14,
+    "archived_engine2_evidence_restored_correct": 98,
+    "full_training_path_evidence_correct": 98,
+    "restored_files": ["ltr_engine2_scores.parquet", "ltr_engine2_queries.json"],
+    "query_fields": {
+      "library_top12_margin": {"deployment_missing": 100, "restored_missing": 0},
+      "fpnet_score_margin": {"deployment_missing": 100, "restored_missing": 2},
+      "number_of_mass_matched_candidates": {"deployment_missing": 100, "restored_missing": 0}
+    }
+  },
+  "correct_per_class_with_full_training_path_evidence": {"1": 98, "2": 69, "3": 80},
+  "correct_per_class_with_deployment_adapter": {"1": 14, "2": 65, "3": 62},
+  "primary_results": "Models and Router evaluated with evidence available to the deployment adapter. The restored-evidence replay is a separate diagnostic."
+}

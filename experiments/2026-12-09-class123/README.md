@@ -41,7 +41,10 @@ python class123_records.py
 | `validation/models_by_class.csv` | 各类别的 Baseline、V2、V3、V4 指标 |
 | `validation/models_overall.csv` | 300 个分子的总体指标 |
 | `validation/router_by_class.csv` | 各类别 Router 正确数及正确率 |
+| `validation/router_evidence_check.json` | 同一 Router 使用提交版证据和本地 Engine 2 诊断证据的对照 |
 
 各类指标的分母为 100。CSV 同时记录实际有输出的 Query 数量。未运行或没有可用证据的模块标为 `unavailable_or_inactive`。本地留存的 `validation/report.json` 还包含 Router 混淆矩阵、各批回退及推理耗时。训练表、候选结构、标签与逐分子结果保留在本地。
 
 Class 1 的新增场景固定使用一条 Query 谱。Class 2 和 Class 3 使用每个分子的全部观测谱。谱条数可影响 Router 结果。原有预训练模型可能见过部分验证分子，本轮指标用于比较本地检索模拟条件下的排序表现。
+
+提交版与训练共用特征提取代码。提交版的原始 Pipeline 输出没有 Engine 2 候选级谱库分数、FPNet 分数及质量窗口计数，派生的三个 Query 特征按缺失值规则处理。只恢复这两份本地 Engine 2 诊断文件后，同一个 Router 在 Class 1 的识别从 14/100 变为 98/100。各模型主表使用提交版可读取的证据。

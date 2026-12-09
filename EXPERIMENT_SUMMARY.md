@@ -89,6 +89,8 @@ Class 1 的新场景固定使用一条 Query 谱。Class 2 和 Class 3 使用分
 
 模块召回、阶段 Top-1 和各类模型得分见 [本次实验结果](experiments/2026-12-09-class123/validation/)。
 
+提交版缺少 Engine 2 的候选级谱库分数、FPNet 分数和质量窗口计数。同一 Router 对 Class 1 的正确数为 14/100。只恢复本地归档的 Engine 2 证据后变为 98/100。主结果表按提交版能读取的证据计算。 [Router 对照](experiments/2026-12-09-class123/validation/router_evidence_check.json)
+
 Kaggle V2 已提交，编号 `59605793`。可见运行已重排 12 个分子。
 
 Kaggle V3 交由用户手动提交，已保存 Notebook 版本 `2`。
