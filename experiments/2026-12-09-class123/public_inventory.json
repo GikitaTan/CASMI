@@ -1,5 +1,27 @@
 {
-  "training": null,
+  "training": {
+    "1": {
+      "molecules": 500,
+      "candidates": 12456,
+      "hits": 253,
+      "candidate_recall_at25": 0.506,
+      "pairwise": 253
+    },
+    "2": {
+      "molecules": 500,
+      "candidates": 12451,
+      "hits": 484,
+      "candidate_recall_at25": 0.968,
+      "pairwise": 483
+    },
+    "3": {
+      "molecules": 500,
+      "candidates": 12464,
+      "hits": 39,
+      "candidate_recall_at25": 0.078,
+      "pairwise": 39
+    }
+  },
   "old_class2_pool": {
     "class2_old_confirmed": 992,
     "class2_identity_overlap_removed": 298,
@@ -12,6 +34,13 @@
       "candidate_rows": 4977,
       "positives": 112,
       "recall_at25": 0.56
+    },
+    "train3": {
+      "class_label": 3,
+      "molecules": 500,
+      "candidate_rows": 12464,
+      "positives": 39,
+      "recall_at25": 0.078
     }
   },
   "validation_complete": false
