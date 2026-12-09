@@ -5,6 +5,14 @@
     "class2_identity_overlap_removed": 298,
     "class2_retained_available": 694
   },
-  "completed_panels": {},
+  "completed_panels": {
+    "train1": {
+      "class_label": 1,
+      "molecules": 200,
+      "candidate_rows": 4977,
+      "positives": 112,
+      "recall_at25": 0.56
+    }
+  },
   "validation_complete": false
 }

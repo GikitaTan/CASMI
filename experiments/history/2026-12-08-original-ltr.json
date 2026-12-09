@@ -300,5 +300,5 @@
     "unconfirmed": 4,
     "all_cohort_recalled": 977
   },
-  "by_class_stage_data": "Not instrumented in the archived holdout. No retrospective class label is inferred from scores."
+  "by_class_stage_data": "Archived source lists and ranking checkpoints are recomputed where preserved. The former holdout is class 0 (unclassified)."
 }

@@ -421,5 +421,5 @@
       "soft_calibration": "unified_ranker_fallback_if_expert_receives_weight"
     }
   },
-  "by_class_stage_data": "Only saved aggregate scores are retained. Module accuracy was not captured in that experiment."
+  "by_class_stage_data": "Archived baseline checkpoints are measured where preserved. Exact historical per-model stage traces were not saved."
 }
