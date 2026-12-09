@@ -1,0 +1,13 @@
+class_label,module,evidence_group,availability,queries,queries_with_module_output,hits_in_recorded_candidates,recall_at25,top1_accuracy,top1_accuracy_when_output,mrr_at25
+1,Baseline,final_models,recorded,100,100,48.0,0.48,0.14,0.14,0.200692872761913
+1,V2,final_models,recorded,100,100,48.0,0.48,0.41,0.41,0.44
+1,V3,final_models,recorded,100,100,48.0,0.48,0.4,0.4,0.4316666666666667
+1,V4,final_models,recorded,100,100,48.0,0.48,0.32,0.32,0.36403210678210685
+2,Baseline,final_models,recorded,100,100,99.0,0.99,0.81,0.81,0.8732207602339181
+2,V2,final_models,recorded,100,100,99.0,0.99,0.95,0.95,0.9683333333333333
+2,V3,final_models,recorded,100,100,99.0,0.99,0.94,0.94,0.9633333333333333
+2,V4,final_models,recorded,100,100,99.0,0.99,0.79,0.79,0.866
+3,Baseline,final_models,recorded,100,100,9.0,0.09,0.02,0.02,0.04267857142857143
+3,V2,final_models,recorded,100,100,9.0,0.09,0.03,0.03,0.05166666666666666
+3,V3,final_models,recorded,100,100,9.0,0.09,0.04,0.04,0.056666666666666664
+3,V4,final_models,recorded,100,100,9.0,0.09,0.05,0.05,0.06416666666666666

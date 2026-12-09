@@ -1,0 +1,5 @@
+class_label,module,evidence_group,availability,queries,queries_with_module_output,hits_in_recorded_candidates,recall_at25,top1_accuracy,top1_accuracy_when_output,mrr_at25
+0,Baseline,final_models,recorded,300,300,156,0.52,0.3233333333333333,0.3233333333333333,0.3721974014748009
+0,V2,final_models,recorded,300,300,156,0.52,0.4633333333333333,0.4633333333333333,0.4866666666666667
+0,V3,final_models,recorded,300,300,156,0.52,0.46,0.46,0.48388888888888887
+0,V4,final_models,recorded,300,300,156,0.52,0.38666666666666666,0.38666666666666666,0.43139959114959114

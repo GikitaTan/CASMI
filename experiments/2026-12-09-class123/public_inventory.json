@@ -41,7 +41,28 @@
       "candidate_rows": 12464,
       "positives": 39,
       "recall_at25": 0.078
+    },
+    "validation1": {
+      "class_label": 1,
+      "molecules": 100,
+      "candidate_rows": 2500,
+      "positives": 48,
+      "recall_at25": 0.48
+    },
+    "validation2": {
+      "class_label": 2,
+      "molecules": 100,
+      "candidate_rows": 2500,
+      "positives": 99,
+      "recall_at25": 0.99
+    },
+    "validation3": {
+      "class_label": 3,
+      "molecules": 100,
+      "candidate_rows": 2500,
+      "positives": 9,
+      "recall_at25": 0.09
     }
   },
-  "validation_complete": false
+  "validation_complete": true
 }
