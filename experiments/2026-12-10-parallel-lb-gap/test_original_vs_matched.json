@@ -1,0 +1,6 @@
+{
+  "queries": 18,
+  "same_top1": 5,
+  "original_leader_in_matched_top25": 15,
+  "comparison": "original public assets and references versus full STRAT under the release reference policy"
+}

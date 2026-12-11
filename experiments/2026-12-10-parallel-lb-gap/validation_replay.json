@@ -1,0 +1,6 @@
+{
+  "runtime_sha256": "abe79b0d279e8712061248fec4f0978babf3159de2d3c4a776624d0b3f0088e4",
+  "models_match_archived_scores": true,
+  "labelled_queries": 150,
+  "baseline_kind": "reference-masked post-STRAT local validation, not original production libraries"
+}

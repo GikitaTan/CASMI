@@ -1,0 +1,8 @@
+{
+  "molecules": 18,
+  "full_spectra": 431,
+  "retained_spectra": 54,
+  "reference_sha256": "f54dd95679b3a8c566559ecf07455f580df54bcd6a15dcd826f91c272f6c96ba",
+  "runtime_sha256": "abe79b0d279e8712061248fec4f0978babf3159de2d3c4a776624d0b3f0088e4",
+  "label_policy": "Class 1 labels read only after candidate retrieval"
+}

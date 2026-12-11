@@ -1,0 +1,5 @@
+{
+  "labelled_queries": 50,
+  "rerank_full_archive_union_mrr": 0.8805619047619048,
+  "rerank_truncated_union_mrr": 0.8805619047619048
+}

@@ -1,0 +1,7 @@
+baseline_kind,variant,queries,same_top1,baseline_top1_in_union,same_as_engine1_highest_score,shared_top25_median,baseline_top1_kept
+original,LTR,18,0,16,18,8.0,8
+original,V3,18,0,16,18,7.0,8
+original,V4,18,0,16,18,10.0,10
+same_reference,LTR,18,10,18,18,9.0,13
+same_reference,V3,18,10,18,18,8.5,13
+same_reference,V4,18,10,18,18,11.5,14

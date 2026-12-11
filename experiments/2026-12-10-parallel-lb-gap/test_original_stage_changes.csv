@@ -1,0 +1,19 @@
+cell,stage,queries,changed_rank1_from_previous,new_candidate_rows_from_previous,covered_final_baseline_leader
+9,Frozen fusion and neural ranking,18,0,0,10
+10,RRF and Physical,18,0,0,10
+13,Mass and Document Prior,18,0,0,10
+14,N1C,18,0,0,10
+15,N1C DL1,18,0,0,10
+17,APEX External Library,18,0,0,10
+18,P5 Tail,18,0,102,12
+19,FR3–25,18,0,0,12
+20,APRIOR,18,0,0,12
+21,UNIQ,18,0,0,12
+22,NPX,18,5,0,12
+23,NPF,18,0,0,12
+24,E180X,18,13,0,12
+32,Analog,18,0,0,12
+33,VT,18,8,144,18
+34,VT–Analog agreement,18,0,2,18
+36,"Formula, AN2 and 6P",18,2,1,18
+38,STRAT,18,0,0,18

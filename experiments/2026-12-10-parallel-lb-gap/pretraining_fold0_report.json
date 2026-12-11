@@ -1,0 +1,9 @@
+{
+  "train_structure_table_sha256": "f20aa1cac23af42e430a6633707fda34e48dea97114bdc3e443897f692df3656",
+  "excluded_split_sha256": "dd62549f81b9540890e0da17a06d0dcd216a2781b2c31687bd333445fe57d45e",
+  "checkpoint_sha256": "ddf6eaaa8e541a16e3f0357ed30f0346e529054f75d5619aedb6024dcb1bd7f0",
+  "fold0_train_structure_rows": 220443,
+  "validation_queries": 150,
+  "same_official_identity": 115,
+  "scope": "published fold train-side structure membership, not individual historical spectra or batches"
+}

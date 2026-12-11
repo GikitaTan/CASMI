@@ -1,0 +1,7 @@
+variant,class_label,mrr,top1,reference_mrr
+drop_engine1_score_and_refit,1,0.8584848484848484,0.8,0.8805619047619048
+drop_engine1_score_and_refit,2,0.99,0.98,0.98
+drop_engine1_score_and_refit,3,0.094,0.06,0.0806666666666666
+raw_engine1_score,1,0.8705555555555554,0.82,0.8805619047619048
+raw_engine1_score,2,0.99,0.98,0.98
+raw_engine1_score,3,0.030666666666666665,0.0,0.0806666666666666
